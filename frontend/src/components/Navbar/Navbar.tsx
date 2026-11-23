@@ -23,7 +23,7 @@ function Navbar() {
         <div className="flex min-w-0 items-center gap-3 sm:gap-6">
           <a
             href="#jp"
-            className="shrink-0 font-display text-xl leading-none transition-colors hover:text-pine"
+            className="shrink-0 font-serif text-xl leading-none transition-colors hover:text-pine"
           >
             JP
           </a>
